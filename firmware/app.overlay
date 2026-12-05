@@ -1,0 +1,37 @@
+&i2c0 {
+  compatible = "nordic,nrf-twim";
+  pinctrl-0 = <&i2c0_default>;
+  pinctrl-1 = <&i2c0_sleep>;
+  pinctrl-names = "default", "sleep";
+  clock-frequency = <I2C_BITRATE_FAST>;
+  status = "okay";
+};
+
+&pinctrl {
+  i2c0_default: i2c0_default {
+    group1 {
+      /* Format: NRF_PSEL(FUNCTION, PORT, PIN) */
+      psels = <NRF_PSEL(TWIM_SDA, 0, 26)>, <NRF_PSEL(TWIM_SCL, 0, 27)>;
+    };
+  };
+
+  i2c0_sleep: i2c0_sleep {
+    group1 {
+      psels = <NRF_PSEL(TWIM_SDA, 0, 26)>, <NRF_PSEL(TWIM_SCL, 0, 27)>;
+      low-power-enable;
+    };
+  };
+
+  spi1_default: spi1_default {
+    group1 {
+      psels = <NRF_PSEL(SPIM_SCK, 0, 14)>, <NRF_PSEL(SPIM_MOSI, 0, 13)>, <NRF_PSEL(SPIM_MISO, 0, 15)>;
+    };
+  };
+
+  spi1_sleep: spi1_sleep {
+    group1 {
+      psels = <NRF_PSEL(SPIM_SCK, 0, 14)>, <NRF_PSEL(SPIM_MOSI, 0, 13)>, <NRF_PSEL(SPIM_MISO, 0, 15)>;
+      low-power-enable;
+    };
+  };
+};

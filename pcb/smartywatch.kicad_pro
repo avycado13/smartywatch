@@ -310,7 +310,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "production/bom.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -347,19 +347,19 @@
           "group_by": true,
           "label": "DNP",
           "name": "${DNP}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -371,15 +371,57 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part",
+          "name": "LCSC Part",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part #",
+          "name": "LCSC Part #",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Digikey Part #",
+          "name": "Digikey Part #",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Footprint"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -422,7 +464,7 @@
         "uuid": "7e3fcea1-375f-4352-9b6c-4ca0c9f28f48"
       }
     ],
-    "used_designators": "SW1,R1-2,#FLG1-3,L1-4,C1-18,#PWR1-32,J1,TP1-4,Y1,U1-2",
+    "used_designators": "TP1-4,Y1,D1,#PWR1-80,SW1-3,C1-40,U1-9,L1-5,R1-10,AE1-2,J1-3,#FLG1-3",
     "variants": []
   },
   "sheets": [
@@ -437,6 +479,18 @@
     [
       "c88151da-2bb4-4310-883f-e805392dd904",
       "Power"
+    ],
+    [
+      "74813816-b81c-4152-a8e6-ae5c6f4812c9",
+      "Sensors"
+    ],
+    [
+      "17fc04b2-47bc-479a-801e-ecab59972fc2",
+      "Bio Sensors"
+    ],
+    [
+      "b209eb57-9a96-4792-9a09-caa508a89031",
+      "UI (Display + buttons)"
     ]
   ],
   "text_variables": {},
