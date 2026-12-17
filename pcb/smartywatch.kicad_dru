@@ -1,0 +1,4 @@
+(version 1)
+(rule "USB_DP_Skew"
+  (condition "A.NetClass == 'USB_90'")
+  (constraint skew (max 1.5mm)))
