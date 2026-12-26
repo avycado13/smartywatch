@@ -1109,6 +1109,12 @@
 		(uuid "25508353-bf4d-4d0a-b9f5-950b647b9312")
 	)
 	(junction
+		(at 322.58 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3ebb6f32-c68a-441b-a933-120f00e49f4a")
+	)
+	(junction
 		(at 346.71 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1155,12 +1161,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df4087e5-3d31-4e91-9b4b-03339c7e82f2")
-	)
-	(junction
-		(at 322.58 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f9a1a329-38ca-4970-844d-3f6bcb7fa83f")
 	)
 	(junction
 		(at 353.06 107.95)
@@ -1318,16 +1318,6 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 92.71) (xy 322.58 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f551f03-8077-4c41-afb8-8b2d86ff6deb")
-	)
-	(wire
-		(pts
 			(xy 375.92 101.6) (xy 375.92 107.95)
 		)
 		(stroke
@@ -1355,6 +1345,16 @@
 			(type default)
 		)
 		(uuid "51be2dfb-0937-4475-9be7-baa49c0b42d1")
+	)
+	(wire
+		(pts
+			(xy 322.58 81.28) (xy 322.58 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5beb2b10-17d5-451e-b4b0-5980ef69b5e6")
 	)
 	(wire
 		(pts
@@ -1528,6 +1528,16 @@
 	)
 	(wire
 		(pts
+			(xy 322.58 92.71) (xy 322.58 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e54090c4-7e7e-4d98-a077-93768db0dde3")
+	)
+	(wire
+		(pts
 			(xy 353.06 107.95) (xy 342.9 107.95)
 		)
 		(stroke
@@ -1545,16 +1555,6 @@
 			(type default)
 		)
 		(uuid "f09c6c28-fd6c-4eba-bc44-9281ab004488")
-	)
-	(wire
-		(pts
-			(xy 322.58 81.28) (xy 322.58 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbdb84b2-a091-4267-9ef5-95b3cf9a2330")
 	)
 	(wire
 		(pts
@@ -2037,86 +2037,6 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 317.5 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6e524d90-446d-48a5-bcaa-e0f95fdbf618")
-		(property "Reference" "SW3"
-			(at 317.5 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 317.5 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 317.5 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 317.5 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "24d3a9b6-c9d7-4130-a378-76a86f98c779")
-		)
-		(pin "2"
-			(uuid "6f596c49-a87d-414d-ac60-bef334d022cd")
-		)
-		(instances
-			(project "smartywatch"
-				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/b209eb57-9a96-4792-9a09-caa508a89031"
-					(reference "SW3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
 		(at 317.5 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -2147,7 +2067,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "easyeda2kicad:SW-SMD_TL6340AF160Q"
 			(at 317.5 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2170,6 +2090,39 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 317.5 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TL6340AF160Q"
+			(at 317.5 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C4944967"
+			(at 317.5 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part #" "141-TL6340AF160QCT-ND"
 			(at 317.5 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2427,6 +2380,119 @@
 			(project "smartywatch"
 				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/b209eb57-9a96-4792-9a09-caa508a89031"
 					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 317.5 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e39f0986-b643-4f61-b920-14d29f6f6a99")
+		(property "Reference" "SW3"
+			(at 317.5 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 317.5 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:SW-SMD_TL6340AF160Q"
+			(at 317.5 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 317.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TL6340AF160Q"
+			(at 317.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C4944967"
+			(at 317.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part #" "141-TL6340AF160QCT-ND"
+			(at 317.5 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92a8cd96-f8a1-4516-a1fd-4e8d45d5c080")
+		)
+		(pin "2"
+			(uuid "68a43415-d67f-4ddf-a4b3-9e058fb9ae0c")
+		)
+		(instances
+			(project "smartywatch"
+				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/b209eb57-9a96-4792-9a09-caa508a89031"
+					(reference "SW3")
 					(unit 1)
 				)
 			)
