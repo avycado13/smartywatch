@@ -2619,6 +2619,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 31.75) (xy 64.77 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af55ede7-2209-4853-a1af-8e5ddedb1526")
+	)
+	(wire
+		(pts
 			(xy 60.96 44.45) (xy 69.85 44.45)
 		)
 		(stroke
@@ -2716,6 +2726,16 @@
 			(type default)
 		)
 		(uuid "d5f94c12-236e-4309-892a-1c88058cc26a")
+	)
+	(wire
+		(pts
+			(xy 59.69 29.21) (xy 64.77 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7f4c234-0173-4079-9a77-fe4043c98fc4")
 	)
 	(wire
 		(pts
@@ -2858,7 +2878,7 @@
 		(uuid "28910131-2120-4003-a76c-3b2c1cbd2462")
 	)
 	(label "SPI.SCK"
-		(at 59.69 29.21 0)
+		(at 64.77 29.21 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2888,7 +2908,7 @@
 		(uuid "6063e50b-54cb-4650-9a28-bcbea516ce0a")
 	)
 	(label "SPI.MOSI"
-		(at 59.69 31.75 0)
+		(at 64.77 31.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
