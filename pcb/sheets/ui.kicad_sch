@@ -683,47 +683,40 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Driver:DRV2605LDGS"
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -10.16 8.255 0)
+			(property "Reference" "D"
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
-			(property "Value" "DRV2605LDGS"
-				(at 2.54 -8.89 0)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv2605l.pdf"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -734,7 +727,7 @@
 					)
 				)
 			)
-			(property "Description" "Haptic driver for LRAs and ERMs with effect library, 2-5.2V, TSSOP-10 (Texas DGS0010A / VSSOP)"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -745,7 +738,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "haptic driver i2c"
+			(property "Description" "Light emitting diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -756,7 +749,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*TSSOP*3x3mm?P0.5mm*"
+			(property "Sim.Pins" "1=K 2=A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -767,24 +760,95 @@
 					)
 				)
 			)
-			(symbol "DRV2605LDGS_0_1"
-				(rectangle
-					(start -10.16 7.62)
-					(end 10.16 -7.62)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
-			(symbol "DRV2605LDGS_1_1"
+			(symbol "LED_1_1"
 				(pin passive line
-					(at 12.7 -5.08 180)
+					(at -3.81 0 0)
 					(length 2.54)
-					(name "REG"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -799,10 +863,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -12.7 2.54 0)
+				(pin passive line
+					(at 3.81 0 180)
 					(length 2.54)
-					(name "SCL"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -810,150 +874,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -12.7 5.08 0)
-					(length 2.54)
-					(name "SDA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -2.54 0)
-					(length 2.54)
-					(name "IN/TRIG"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -12.7 -5.08 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 10.16 270)
-					(length 2.54)
-					(name "VDD/NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 5.08 180)
-					(length 2.54)
-					(name "OUT+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 2.54 180)
-					(length 2.54)
-					(name "OUT-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 10.16 270)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1384,6 +1304,12 @@
 		)
 	)
 	(junction
+		(at 288.29 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "18d0a907-8f8d-45bc-b9bd-5e01d714f00e")
+	)
+	(junction
 		(at 363.22 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1394,18 +1320,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3ebb6f32-c68a-441b-a933-120f00e49f4a")
-	)
-	(junction
-		(at 346.71 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4af96cc6-df05-45dd-89b8-66adacc4b85d")
-	)
-	(junction
-		(at 342.9 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4ea4d2cb-6de5-4562-842a-5f9c2356e773")
 	)
 	(junction
 		(at 342.9 107.95)
@@ -1420,10 +1334,10 @@
 		(uuid "6a2da85c-458f-4a6c-9832-0b4e3751dc31")
 	)
 	(junction
-		(at 342.9 88.9)
+		(at 278.13 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9d52db73-1588-4174-bb56-0e011b787726")
+		(uuid "88ff45aa-d426-46e9-86d8-4fb05a71ec86")
 	)
 	(junction
 		(at 363.22 93.98)
@@ -1438,10 +1352,10 @@
 		(uuid "db5faf63-c8a3-4246-84f9-5612ce0c8cb6")
 	)
 	(junction
-		(at 346.71 104.14)
+		(at 342.9 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "df4087e5-3d31-4e91-9b4b-03339c7e82f2")
+		(uuid "f5bd4f11-5dad-4b5b-8c07-7e70be6b22c1")
 	)
 	(junction
 		(at 353.06 107.95)
@@ -1489,16 +1403,6 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 104.14) (xy 346.71 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "014c206b-36dc-4064-b524-2d37b8c16d6c")
-	)
-	(wire
-		(pts
 			(xy 387.35 105.41) (xy 387.35 113.03)
 		)
 		(stroke
@@ -1506,6 +1410,16 @@
 			(type default)
 		)
 		(uuid "015a99a9-0c0b-4b86-9901-365797a6e2d9")
+	)
+	(wire
+		(pts
+			(xy 373.38 88.9) (xy 375.92 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "084caed9-7707-4da4-ae80-086c233acfaa")
 	)
 	(wire
 		(pts
@@ -1537,36 +1451,6 @@
 		)
 		(uuid "151c9fc5-e4b9-4c4b-bee4-1df4efabcc9d")
 	)
-	(wire
-		(pts
-			(xy 342.9 93.98) (xy 342.9 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b1f8b73-b2ef-4fe6-a51c-83289bea196a")
-	)
-	(wire
-		(pts
-			(xy 346.71 102.87) (xy 346.71 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ef97546-2d27-4873-b716-21dcd2378536")
-	)
-	(wire
-		(pts
-			(xy 342.9 86.36) (xy 342.9 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31e7321d-da74-4ec3-8ecd-a618cf3ef562")
-	)
 	(bus
 		(pts
 			(xy 350.52 76.2) (xy 364.49 76.2)
@@ -1579,6 +1463,16 @@
 	)
 	(wire
 		(pts
+			(xy 342.9 86.36) (xy 342.9 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39389299-6eb8-4779-b0ea-b521aaac8b0d")
+	)
+	(wire
+		(pts
 			(xy 363.22 93.98) (xy 363.22 95.25)
 		)
 		(stroke
@@ -1586,16 +1480,6 @@
 			(type default)
 		)
 		(uuid "396f6057-5fad-4f55-ad6d-ac233435c5d4")
-	)
-	(wire
-		(pts
-			(xy 342.9 88.9) (xy 346.71 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3cab908a-330b-488a-94b3-dd9ee1235d2c")
 	)
 	(wire
 		(pts
@@ -1639,23 +1523,13 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 88.9) (xy 342.9 91.44)
+			(xy 278.13 124.46) (xy 278.13 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "612bf9c8-389d-4e4b-8180-f0d143215a4f")
-	)
-	(wire
-		(pts
-			(xy 346.71 95.25) (xy 346.71 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61db0332-bee8-433b-b2e5-194ea65e4eaa")
+		(uuid "63b96b36-5db5-4de9-8dee-7d656cb466b4")
 	)
 	(wire
 		(pts
@@ -1699,13 +1573,13 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 88.9) (xy 375.92 88.9)
+			(xy 288.29 130.81) (xy 288.29 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "826e8c0e-aa44-49dd-8e55-13ed57e40b31")
+		(uuid "78732f10-9104-47ab-8c35-6085fdbaa75b")
 	)
 	(bus
 		(pts
@@ -1716,6 +1590,16 @@
 			(type default)
 		)
 		(uuid "8e77de63-62d2-4b60-b997-0eb8947f84f7")
+	)
+	(wire
+		(pts
+			(xy 278.13 119.38) (xy 280.67 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9084edfa-450f-42a5-b630-ba0c224c2d95")
 	)
 	(wire
 		(pts
@@ -1779,6 +1663,16 @@
 	)
 	(wire
 		(pts
+			(xy 288.29 119.38) (xy 288.29 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4ee7326-4dfb-454e-a1fd-af4c719137dc")
+	)
+	(wire
+		(pts
 			(xy 367.03 81.28) (xy 375.92 81.28)
 		)
 		(stroke
@@ -1809,6 +1703,16 @@
 	)
 	(wire
 		(pts
+			(xy 280.67 130.81) (xy 278.13 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d687a934-dc36-477e-87c5-49b11a5ac581")
+	)
+	(wire
+		(pts
 			(xy 363.22 104.14) (xy 373.38 104.14)
 		)
 		(stroke
@@ -1819,6 +1723,26 @@
 	)
 	(wire
 		(pts
+			(xy 278.13 130.81) (xy 278.13 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db73078f-7ffe-4722-919d-f413dc0b939a")
+	)
+	(wire
+		(pts
+			(xy 264.16 124.46) (xy 278.13 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e174962b-52cf-4318-b201-aa6d80e5475b")
+	)
+	(wire
+		(pts
 			(xy 322.58 92.71) (xy 322.58 99.06)
 		)
 		(stroke
@@ -1826,6 +1750,16 @@
 			(type default)
 		)
 		(uuid "e54090c4-7e7e-4d98-a077-93768db0dde3")
+	)
+	(wire
+		(pts
+			(xy 342.9 91.44) (xy 342.9 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6734d0d-46da-4341-836e-941a2b3df4fd")
 	)
 	(wire
 		(pts
@@ -1921,6 +1855,17 @@
 		)
 		(uuid "3721d778-fcb8-4ed0-84e8-23773f9b201a")
 	)
+	(hierarchical_label "LED_PWR"
+		(shape input)
+		(at 264.16 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "58c6ccb5-21b7-4167-8f79-d2c98e5cc6f0")
+	)
 	(hierarchical_label "BUTTON_2"
 		(shape input)
 		(at 307.34 92.71 180)
@@ -1932,112 +1877,16 @@
 		)
 		(uuid "98a5e1fb-c6bb-4e5f-8b0b-85b0059e5a43")
 	)
-	(symbol
-		(lib_id "Driver:DRV2605LDGS")
-		(at 347.98 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "263b7410-0733-4e33-becc-0464fceef47b")
-		(property "Reference" "U11"
-			(at 350.1233 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+	(hierarchical_label "DISP"
+		(shape input)
+		(at 373.38 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "DRV2605LDGS"
-			(at 350.1233 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm"
-			(at 347.98 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv2605l.pdf"
-			(at 347.98 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Haptic driver for LRAs and ERMs with effect library, 2-5.2V, TSSOP-10 (Texas DGS0010A / VSSOP)"
-			(at 347.98 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "dc48ec55-0595-4567-a924-de3c499624e4")
-		)
-		(pin "10"
-			(uuid "368075c7-e12d-49b4-a271-3b0197023016")
-		)
-		(pin "9"
-			(uuid "a81e08ac-e3e9-441b-bbe1-6b42bb3a842a")
-		)
-		(pin "7"
-			(uuid "dd2778ce-e775-4b22-9400-0dc142b66e9d")
-		)
-		(pin "3"
-			(uuid "55e979f9-8819-4afd-8d66-130aea1993f3")
-		)
-		(pin "2"
-			(uuid "e5323c1e-a4a7-425f-8a83-b2507167ba38")
-		)
-		(pin "1"
-			(uuid "31718118-700e-4b5a-8e1e-f438c908e761")
-		)
-		(pin "6"
-			(uuid "7322c232-b0b9-4929-93e6-1059df40e4e9")
-		)
-		(pin "8"
-			(uuid "d58c7198-8863-4d1a-93d6-808c536c5132")
-		)
-		(pin "4"
-			(uuid "34393b75-7436-4ff8-8b67-7d4aea52b5b3")
-		)
-		(instances
-			(project "smartywatch"
-				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/b209eb57-9a96-4792-9a09-caa508a89031"
-					(reference "U11")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "e4be84c9-af8d-4dd7-b36a-d91333747d47")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -2115,88 +1964,6 @@
 			(project "smartywatch"
 				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/b209eb57-9a96-4792-9a09-caa508a89031"
 					(reference "C40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 346.71 99.06 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "27fb5ab8-ed2e-45b8-a9dc-0296d6ab0a2c")
-		(property "Reference" "C38"
-			(at 342.9 97.7899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 342.9 100.3299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 345.7448 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 346.71 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 346.71 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7ca1ca24-fad7-4498-94c8-c2fa98a0f343")
-		)
-		(pin "2"
-			(uuid "805ebf53-dc01-4f04-a060-b6d5078626e3")
-		)
-		(instances
-			(project "smartywatch"
-				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/b209eb57-9a96-4792-9a09-caa508a89031"
-					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -2619,6 +2386,266 @@
 			(project "smartywatch"
 				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/b209eb57-9a96-4792-9a09-caa508a89031"
 					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 284.48 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9832eec-b0b0-49c9-9d6b-87f419324075")
+		(property "Reference" "D1"
+			(at 282.8925 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 282.8925 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+			(at 284.48 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 284.48 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 284.48 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1a773b1-458e-45fe-acb5-df0bc98bad4a")
+		)
+		(pin "2"
+			(uuid "517defca-d148-4886-961b-e3935c0ac5a3")
+		)
+		(instances
+			(project "smartywatch"
+				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/b209eb57-9a96-4792-9a09-caa508a89031"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 288.29 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac6ed6bc-b354-4a9d-b700-ca7419d111b7")
+		(property "Reference" "#PWR088"
+			(at 288.29 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 288.29 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 288.29 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 288.29 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 288.29 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "206512fe-0de9-4c3b-8141-391e3be83b03")
+		)
+		(instances
+			(project "smartywatch"
+				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/b209eb57-9a96-4792-9a09-caa508a89031"
+					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 284.48 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b3d89df0-d72d-437c-9de1-fde5b3ea6782")
+		(property "Reference" "D2"
+			(at 282.8925 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 282.8925 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+			(at 284.48 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 284.48 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 284.48 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 284.48 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "befa0fb8-94cd-4bf5-accd-e42737d4dc1f")
+		)
+		(pin "2"
+			(uuid "233e41cc-2672-42c4-a238-f743f12e01c2")
+		)
+		(instances
+			(project "smartywatch"
+				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/b209eb57-9a96-4792-9a09-caa508a89031"
+					(reference "D2")
 					(unit 1)
 				)
 			)
