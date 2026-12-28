@@ -1,0 +1,49 @@
+&spi1 {
+  status = "okay";
+
+  lsm6dsv: lsm6dsv@0 {
+    compatible = "st,lsm6dsv16x";
+    reg = <0>;
+    spi-max-frequency = <DT_FREQ_M(10)>;
+    int1-gpios = <&gpio1 1 GPIO_ACTIVE_HIGH>;
+    int2-gpios = <&gpio1 2 GPIO_ACTIVE_HIGH>;
+    accel-range = <LSM6DSV16X_DT_FS_8G>;
+    accel-odr = <LSM6DSVXXX_DT_ODR_AT_60Hz>;
+    gyro-range = <LSM6DSV16X_DT_FS_2000DPS>;
+    gyro-odr = <LSM6DSVXXX_DT_ODR_AT_60Hz>;
+  };
+};
+
+&i2c0 {
+  status = "okay";
+
+  max30101: max30101@57 {
+    compatible = "maxim,max30101";
+    reg = <0x57>;
+    irq-gpios = <&gpio 7 ( GPIO_ACTIVE_LOW | GPIO_PULL_UP )>;
+    status = "okay";
+
+    /* Optional tuning properties (defaults shown) */
+    smp-sr = <50>;
+
+    /* Sample rate: 50, 100, 200, 400, 800, 1000, 1600, 3200 Hz */
+    led-pw = <69>;
+
+    /* Pulse width: 69, 118, 215, or 411 us */
+    led-pa = [ff ff ff];
+
+    /* LED current [Red, IR, Green] (0x00 to 0xff) */
+    /* int-gpios = <&gpio0 12 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>; */
+  };
+};
+
+&uart1 {
+  status = "okay";
+  current-speed = <115200>;
+
+  gnss: u_blox_m10s {
+    compatible = "u-blox,m10";
+    initial-baudrate = <9600>;
+    fix-rate = <1000>;
+  };
+};

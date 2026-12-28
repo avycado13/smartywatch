@@ -1,0 +1,174 @@
+{
+  "boosts": [],
+  "charger": {
+    "vTerm": 3.5,
+    "vTrickleFast": 2.5,
+    "iChg": 32,
+    "enabled": true,
+    "iTerm": 10,
+    "iBatLim": 1000,
+    "enableRecharging": true,
+    "enableVBatLow": false,
+    "ntcThermistor": "Ignore NTC",
+    "ntcBeta": 3380,
+    "tChgStop": 110,
+    "tChgResume": 100,
+    "vTermR": 3.6,
+    "tCold": 0,
+    "tCool": 10,
+    "tWarm": 45,
+    "tHot": 60,
+    "jeitaILabelCold": 0,
+    "jeitaILabelCool": 3,
+    "jeitaILabelNominal": 4,
+    "jeitaILabelWarm": 5,
+    "jeitaILabelHot": 7,
+    "jeitaVLabelCold": 0,
+    "jeitaVLabelCool": 1,
+    "jeitaVLabelNominal": 3,
+    "jeitaVLabelWarm": 4,
+    "jeitaVLabelHot": 7
+  },
+  "bucks": [
+    {
+      "vOutNormal": 3,
+      "vOutRetention": 1,
+      "mode": "vSet",
+      "modeControl": "Auto",
+      "onOffControl": "Off",
+      "retentionControl": "Off",
+      "enabled": true,
+      "activeDischarge": false
+    },
+    {
+      "vOutNormal": 1.8,
+      "vOutRetention": 1,
+      "mode": "vSet",
+      "modeControl": "Auto",
+      "onOffControl": "Off",
+      "retentionControl": "Off",
+      "enabled": true,
+      "activeDischarge": false
+    }
+  ],
+  "ldos": [
+    {
+      "activeDischarge": false,
+      "enabled": false,
+      "mode": "Load_switch",
+      "onOffControl": "SW",
+      "softStart": true,
+      "softStartCurrent": 25,
+      "softStartCurrentDropdownDisabled": false,
+      "voltage": 1
+    },
+    {
+      "activeDischarge": false,
+      "enabled": false,
+      "mode": "Load_switch",
+      "onOffControl": "SW",
+      "softStart": true,
+      "softStartCurrent": 25,
+      "softStartCurrentDropdownDisabled": false,
+      "voltage": 1
+    }
+  ],
+  "gpios": [
+    {
+      "mode": 5,
+      "pull": 1,
+      "pullEnabled": false,
+      "drive": 1,
+      "driveEnabled": true,
+      "openDrain": false,
+      "openDrainEnabled": true,
+      "debounce": false,
+      "debounceEnabled": false
+    },
+    {
+      "mode": 0,
+      "pull": 1,
+      "pullEnabled": true,
+      "drive": 1,
+      "driveEnabled": false,
+      "openDrain": false,
+      "openDrainEnabled": true,
+      "debounce": false,
+      "debounceEnabled": true
+    },
+    {
+      "mode": 0,
+      "pull": 1,
+      "pullEnabled": true,
+      "drive": 1,
+      "driveEnabled": false,
+      "openDrain": false,
+      "openDrainEnabled": true,
+      "debounce": false,
+      "debounceEnabled": true
+    },
+    {
+      "mode": 0,
+      "pull": 1,
+      "pullEnabled": true,
+      "drive": 1,
+      "driveEnabled": false,
+      "openDrain": false,
+      "openDrainEnabled": true,
+      "debounce": false,
+      "debounceEnabled": true
+    },
+    {
+      "mode": 0,
+      "pull": 1,
+      "pullEnabled": true,
+      "drive": 1,
+      "driveEnabled": false,
+      "openDrain": false,
+      "openDrainEnabled": true,
+      "debounce": false,
+      "debounceEnabled": true
+    }
+  ],
+  "leds": [
+    {
+      "cardLabel": "LED 0",
+      "mode": "Not used"
+    },
+    {
+      "cardLabel": "LED 1",
+      "mode": "Not used"
+    },
+    {
+      "cardLabel": "LED 2",
+      "mode": "Not used"
+    }
+  ],
+  "pof": {
+    "enabled": true,
+    "resetThreshold": 2.8,
+    "polarity": "Active high"
+  },
+  "lowPower": {
+    "invPolarity": true,
+    "timeToActive": "96"
+  },
+  "reset": {
+    "longPressResetPinSel": "one_button"
+  },
+  "timerConfig": {
+    "mode": 0,
+    "prescaler": "Slow",
+    "period": 0
+  },
+  "fuelGaugeSettings": {
+    "enabled": true,
+    "chargingSamplingRate": 500
+  },
+  "firmwareVersion": "1.5.2+0",
+  "deviceType": "npm1300",
+  "usbPower": {
+    "currentLimiter": 0.1
+  },
+  "fileFormatVersion": 2
+}
