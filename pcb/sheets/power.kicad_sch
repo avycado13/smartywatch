@@ -4410,12 +4410,6 @@
 		(uuid "ddc49853-607e-4230-b3c3-15c21a98d358")
 	)
 	(junction
-		(at 246.38 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0fd8f52d-fbf0-49ad-9aee-74bfbfc1572d")
-	)
-	(junction
 		(at 331.47 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4652,6 +4646,16 @@
 			(type default)
 		)
 		(uuid "093d47c8-1330-485c-af45-7f7b6938cbaf")
+	)
+	(wire
+		(pts
+			(xy 138.43 34.29) (xy 138.43 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09eaad6e-b45a-46ab-aa7b-6b71eb1f6452")
 	)
 	(wire
 		(pts
@@ -5325,16 +5329,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 33.02) (xy 138.43 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1e58f90-3d20-4602-b11b-afaa0716b175")
-	)
-	(wire
-		(pts
 			(xy 166.37 68.58) (xy 184.15 68.58)
 		)
 		(stroke
@@ -5372,16 +5366,6 @@
 			(type default)
 		)
 		(uuid "a7a08a67-54e7-4caa-ae0f-a3d1b556aebe")
-	)
-	(wire
-		(pts
-			(xy 246.38 50.8) (xy 254 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8d09963-2614-4fe6-ae44-57c0d900126d")
 	)
 	(wire
 		(pts
@@ -5575,16 +5559,6 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 50.8) (xy 246.38 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "caec9411-0d80-43bc-ae65-e414caaf1d59")
-	)
-	(wire
-		(pts
 			(xy 99.06 71.12) (xy 106.68 71.12)
 		)
 		(stroke
@@ -5675,7 +5649,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 50.8) (xy 246.38 54.61)
+			(xy 254 50.8) (xy 254 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5742,6 +5716,16 @@
 			(type default)
 		)
 		(uuid "e72a332a-7c56-446c-8b79-c2ca72598f0c")
+	)
+	(wire
+		(pts
+			(xy 135.89 33.02) (xy 135.89 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e86d013d-6d4b-4aa0-a1b6-994d8c95a9d3")
 	)
 	(wire
 		(pts
@@ -6264,6 +6248,17 @@
 			(justify right)
 		)
 		(uuid "6bcfcb40-a68e-4146-aa47-180ce0eea33f")
+	)
+	(hierarchical_label "LED_PWR"
+		(shape input)
+		(at 138.43 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7c82b117-8fc0-4b53-b6b7-0226ae10b49b")
 	)
 	(hierarchical_label "BOOST_EN"
 		(shape input)
@@ -7159,7 +7154,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 246.38 54.61 0)
+		(at 254 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7170,7 +7165,7 @@
 		(fields_autoplaced yes)
 		(uuid "24322ee2-f892-41b8-9f36-4480b82c878c")
 		(property "Reference" "#PWR028"
-			(at 246.38 60.96 0)
+			(at 254 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7181,7 +7176,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 246.38 59.69 0)
+			(at 254 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7191,7 +7186,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 246.38 54.61 0)
+			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7202,7 +7197,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 54.61 0)
+			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7213,7 +7208,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 246.38 54.61 0)
+			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7267,7 +7262,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
 			(at 201.93 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7343,118 +7338,6 @@
 			(project "smartywatch"
 				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/c88151da-2bb4-4310-883f-e805392dd904"
 					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 237.49 50.8 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26567ba0-81ab-4894-8399-f9cff09cab83")
-		(property "Reference" "TP4"
-			(at 234.95 46.2279 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 234.95 48.7679 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 232.41 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 237.49 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 237.49 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" ""
-			(at 237.49 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part #" ""
-			(at 237.49 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "710ca52c-068c-4626-b26e-7aa6a7e8436e")
-		)
-		(instances
-			(project "smartywatch"
-				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/c88151da-2bb4-4310-883f-e805392dd904"
-					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -7772,6 +7655,84 @@
 			(project "smartywatch"
 				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/c88151da-2bb4-4310-883f-e805392dd904"
 					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V0")
+		(at 135.89 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a162370-07e8-488e-94b1-e2eed0e3bcae")
+		(property "Reference" "#PWR055"
+			(at 135.89 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V0"
+			(at 135.89 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V0\""
+			(at 135.89 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f235068-183b-4282-bc75-56c9f6cb0924")
+		)
+		(instances
+			(project "smartywatch"
+				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/c88151da-2bb4-4310-883f-e805392dd904"
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -8295,7 +8256,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "VBAT"
+		(property "Value" "BATT+"
 			(at 256.54 42.4179 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10529,7 +10490,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Bridge_Pitch2.54mm_Drill1.0mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 201.93 31.75 0)
 			(hide yes)
 			(show_name no)

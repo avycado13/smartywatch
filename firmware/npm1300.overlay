@@ -42,6 +42,7 @@
       };
 
       npm1300_ldo1: LDO1 {
+        regulator-boot-on;
         regulator-min-microvolt = <1000000>;
         regulator-max-microvolt = <3300000>;
         regulator-initial-mode = <NPM13XX_LDSW_MODE_LDSW>;

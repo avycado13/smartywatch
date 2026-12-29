@@ -54,13 +54,13 @@
   "ldos": [
     {
       "activeDischarge": false,
-      "enabled": false,
+      "enabled": true,
       "mode": "Load_switch",
       "onOffControl": "SW",
       "softStart": true,
       "softStartCurrent": 25,
       "softStartCurrentDropdownDisabled": false,
-      "voltage": 1
+      "voltage": 3
     },
     {
       "activeDischarge": false,
