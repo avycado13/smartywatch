@@ -212,6 +212,7 @@
       "track_widths": [
         0.0,
         0.15,
+        0.15367,
         0.2
       ],
       "tuning_pattern_settings": {
@@ -533,14 +534,25 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.6,
-        "diff_pair_gap": 0.127,
-        "diff_pair_width": 0.175,
-        "name": "USB_90",
+        "clearance": 0.2,
+        "name": "ANT_50",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.175,
+        "track_width": 0.150876,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_width": 0.15367,
+        "name": "USB_90",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15367,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
@@ -554,11 +566,31 @@
     "netclass_patterns": [
       {
         "netclass": "USB_90",
-        "pattern": "D+"
+        "pattern": "/Power/D-"
       },
       {
         "netclass": "USB_90",
-        "pattern": "D-"
+        "pattern": "/Power/D+"
+      },
+      {
+        "netclass": "ANT_50",
+        "pattern": "Net-(AE1-FEED)"
+      },
+      {
+        "netclass": "ANT_50",
+        "pattern": "Net-(C20-Pad1)"
+      },
+      {
+        "netclass": "ANT_50",
+        "pattern": "/MCU/ANT"
+      },
+      {
+        "netclass": "ANT_50",
+        "pattern": "Net-(U7-RF_IN)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(AE2-FEED)"
       }
     ]
   },
@@ -738,7 +770,7 @@
         "uuid": "7e3fcea1-375f-4352-9b6c-4ca0c9f28f48"
       }
     ],
-    "used_designators": "JP1-2,R1-12,Y1-2,#PWR1-89,D1-2,U1-11,SW1-3,C1-46,L1-6,AE1-2,J1-3,#PWRA83,TP1-4,#FLG1-7",
+    "used_designators": "JP1-2,R1-12,Y1-2,#PWR1-89,D1-2,U1-11,C1-46,SW1-3,AE1-2,L1-6,J1-3,#PWRA83,TP1-4,#FLG1-7",
     "variants": []
   },
   "sheets": [
