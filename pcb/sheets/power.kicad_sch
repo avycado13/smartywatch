@@ -4231,18 +4231,6 @@
 		(uuid "9eccd69e-71f9-48a1-b5a2-472a142ceeb2")
 	)
 	(rectangle
-		(start 185.42 105.41)
-		(end 213.36 132.08)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "b7dda037-728f-4f5d-8fae-b6ba3fad2f05")
-	)
-	(rectangle
 		(start 228.6 72.39)
 		(end 355.6 153.67)
 		(stroke
@@ -4377,16 +4365,6 @@
 			)
 		)
 		(uuid "be3d3cf8-faed-4ca3-a074-383d0da5b6a0")
-	)
-	(text "wake pmic from sleep mode\n"
-		(exclude_from_sim no)
-		(at 199.39 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c1ce24ff-f335-4b57-87a2-d4ac460d3f71")
 	)
 	(text "Sets Buck 1 to +3v0"
 		(exclude_from_sim no)
@@ -4564,6 +4542,10 @@
 	(no_connect
 		(at 140.97 40.64)
 		(uuid "7b1e859d-7d87-4878-adb5-7de1d2711955")
+	)
+	(no_connect
+		(at 143.51 104.14)
+		(uuid "87fc5e18-38b7-4625-9cf3-497fdc978260")
 	)
 	(no_connect
 		(at 143.51 40.64)
@@ -4979,16 +4961,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 104.14) (xy 143.51 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c7d94e9-5b60-4561-9652-ec8c62f258b0")
-	)
-	(wire
-		(pts
 			(xy 146.05 104.14) (xy 146.05 107.95)
 		)
 		(stroke
@@ -5066,16 +5038,6 @@
 			(type default)
 		)
 		(uuid "726d4603-198b-41e6-a742-900187bc4e1b")
-	)
-	(wire
-		(pts
-			(xy 207.01 118.11) (xy 207.01 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7328a4fa-6fda-4b8d-9bd3-cce49cdb479c")
 	)
 	(wire
 		(pts
@@ -5519,16 +5481,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 118.11) (xy 196.85 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c16dd7b7-917f-42a7-ab37-c070afbf2417")
-	)
-	(wire
-		(pts
 			(xy 35.56 50.8) (xy 54.61 50.8)
 		)
 		(stroke
@@ -5937,16 +5889,6 @@
 		)
 		(uuid "579348c4-ec2c-4e54-a094-0314d7a47b27")
 	)
-	(label "SHPHLD"
-		(at 187.96 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "70dc63ce-766e-408c-bf98-d2af5e470a0f")
-	)
 	(label "CC1"
 		(at 275.59 92.71 180)
 		(effects
@@ -6096,16 +6038,6 @@
 			(justify left bottom)
 		)
 		(uuid "d6bcd6b7-fc03-4670-9949-0f7b868c2452")
-	)
-	(label "SHPHLD"
-		(at 143.51 114.3 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dc53476f-e5b3-4020-8871-5ea56ec51cea")
 	)
 	(label "VDDIO"
 		(at 30.48 124.46 0)
@@ -7225,119 +7157,6 @@
 			(project "smartywatch"
 				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/c88151da-2bb4-4310-883f-e805392dd904"
 					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:Jumper_2_Open")
-		(at 201.93 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "262511b0-9d7f-4bd2-bfe8-1f7452bd6a7e")
-		(property "Reference" "JP2"
-			(at 201.93 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Jumper_2_Open"
-			(at 201.93 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 201.93 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, open"
-			(at 201.93 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 201.93 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" ""
-			(at 201.93 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part #" ""
-			(at 201.93 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "296fda52-f50e-4f89-b2a9-06ef374a5ecd")
-		)
-		(pin "1"
-			(uuid "65a06f44-2a24-4cc0-ac6f-da3a660b9158")
-		)
-		(instances
-			(project "smartywatch"
-				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/c88151da-2bb4-4310-883f-e805392dd904"
-					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -8608,84 +8427,6 @@
 			(project "smartywatch"
 				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/c88151da-2bb4-4310-883f-e805392dd904"
 					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 207.01 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7420ea79-c5d4-4680-a986-265b48381d23")
-		(property "Reference" "#PWR030"
-			(at 207.01 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 207.01 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 207.01 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 207.01 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 207.01 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c05e9ea9-69c4-4b05-8811-db3bf2e1e590")
-		)
-		(instances
-			(project "smartywatch"
-				(path "/7e3fcea1-375f-4352-9b6c-4ca0c9f28f48/c88151da-2bb4-4310-883f-e805392dd904"
-					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -10490,7 +10231,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
 			(at 201.93 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10951,7 +10692,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:USB-C-SMD_SHOUHAN_TYPE-C-16PFS-2JCB1.2-H6.5"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 256.54 102.87 0)
 			(hide yes)
 			(show_name no)
