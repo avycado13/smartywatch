@@ -159,7 +159,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.15,
+        "min_track_width": 0.1,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.7,
         "solder_mask_to_copper_clearance": 0.0,
@@ -211,6 +211,7 @@
       ],
       "track_widths": [
         0.0,
+        0.12,
         0.15,
         0.15367,
         0.2
@@ -245,6 +246,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.45,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
@@ -542,7 +547,7 @@
         "track_width": 0.150876,
         "tuning_profile": "",
         "via_diameter": 0.45,
-        "via_drill": 0.2
+        "via_drill": 0.3
       },
       {
         "clearance": 0.2,
